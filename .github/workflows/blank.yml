@@ -7,7 +7,7 @@ on:
   workflow_dispatch: # permite rodar na mão pela aba Actions
   push:
     branches: [main]
-    paths: [".github/workflows/blank.yml"] # roda uma vez quando este arquivo muda
+    paths: [".github/workflows/blank.yml", ".github/scripts/**"] # roda quando o workflow ou os scripts mudam
 
 permissions:
   contents: write
@@ -17,6 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
@@ -25,6 +27,14 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake.gif
             dist/rastro.svg?color_snake=#8e1b1b&color_dots=#161311,#3a2c1f,#5e4428,#8a6532,#b9904a
+
+      # estatísticas próprias no estilo do README (não depende do github-readme-stats)
+      - name: Registros
+        continue-on-error: true
+        run: python3 .github/scripts/registros.py dist/registros.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USER_LOGIN: ${{ github.repository_owner }}
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:

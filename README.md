@@ -13,11 +13,11 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="img/souls/lore-light.png">
-  <img src="img/souls/lore-dark.png" width="100%" alt="Um estudante de Engenharia de Software vindo de Salvador. Partiu em busca do primeiro emprego na área levando pouca coisa: Java, Spring Boot e uma xícara de café que nunca esfria.">
+  <img src="img/souls/lore-dark.png" width="100%" alt="Um estudante de Engenharia de Software vindo de Salvador. viciado na área levando pouca coisa: Java, Spring Boot e uma xícara de café que nunca esfria.">
 </picture>
 
 <p align="center">
-  <img src="img/cavaleiro-carmesim.svg" width="36%" alt="Cavaleiro de armadura prateada e capa carmesim, desenhado em ASCII animado"> <img src="img/souls/status.jpg" width="62%" alt="Ficha do personagem: Uelisson Tiago, estudante em Salvador, BA. Nível 23, classe Engenharia de Software, guilda UCSal. Missão: o primeiro emprego. Arma principal: Java. Em treino: Java e Spring Boot.">
+  <img src="img/cavaleiro-carmesim.svg" width="36%" alt="Cavaleiro de armadura prateada e capa carmesim, desenhado em ASCII animado"> <img src="img/souls/status.jpg" width="62%" alt="Ficha do personagem: Uelisson Tiago, estudante em Salvador, BA. Nível 24, classe Engenharia de Software, guilda UCSal. Missão: evoluir. Arma principal: Java na mão direita e angular na mão esquerda. Em treino: Dados.">
 </p>
 
 <br>

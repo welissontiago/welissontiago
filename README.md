@@ -12,12 +12,12 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="img/souls/lore-light.png">
-  <img src="img/souls/lore-dark.png" width="100%" alt="Um estudante de Engenharia de Software vindo de Salvador. Viciado em evoluir na área, levando pouca coisa: Java, Spring Boot e uma xícara de café que nunca esfria.">
+  <source media="(prefers-color-scheme: light)" srcset="img/souls/lore-light-v2.png">
+  <img src="img/souls/lore-dark-v2.png" width="100%" alt="Um estudante de Engenharia de Software vindo de Salvador. Viciado em evoluir na área, levando pouca coisa: Java, Spring Boot e uma xícara de café que nunca esfria.">
 </picture>
 
 <p align="center">
-  <img src="img/cavaleiro-carmesim.svg" width="36%" alt="Cavaleiro de armadura prateada e capa carmesim, desenhado em ASCII animado"> <img src="img/souls/status.jpg" width="62%" alt="Ficha do personagem: Uelisson Tiago, estudante em Salvador, BA. Nível 24, classe Engenharia de Software, guilda UCSal. Missão: evoluir. Java na mão direita e Angular na mão esquerda. Combustível: café. Em treino: Dados. Próximo nível: continuar evoluindo.">
+  <img src="img/cavaleiro-carmesim.svg" width="36%" alt="Cavaleiro de armadura prateada e capa carmesim, desenhado em ASCII animado"> <img src="img/souls/status-v2.jpg" width="62%" alt="Ficha do personagem: Uelisson Tiago, estudante em Salvador, BA. Nível 24, classe Engenharia de Software, guilda UCSal. Missão: evoluir. Java na mão direita e Angular na mão esquerda. Combustível: café. Em treino: Dados. Próximo nível: continuar evoluindo.">
 </p>
 
 <br>

@@ -1,5 +1,6 @@
 <img src="img/ezgif.com-optimize (1).gif" width="100%">
 
+<img align="right" src="img/cavaleiro-carmesim.svg" width="290" alt="Cavaleiro carmesim em ASCII animado">
 
 <div>
   
@@ -24,8 +25,6 @@
   <img src="https://github-readme-stats.vercel.app/api?username=welissontiago&show_icons=true&theme=tokyonight" />
 </div>
 
-
-</div>
 <div align="center">
   <a href="https://www.linkedin.com/in/Uelisson-Tiago/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
   <a href="mailto:tagots09@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>

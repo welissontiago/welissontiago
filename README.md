@@ -37,8 +37,7 @@
 </picture>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=welissontiago&show_icons=true&locale=pt-br&custom_title=Registros&border_radius=0&bg_color=0c0b0a&border_color=2b2722&title_color=d9d0c0&text_color=a39a8b&icon_color=b39a62&ring_color=8e1b1b" alt="Registros do GitHub de Uelisson Tiago">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=welissontiago&layout=compact&langs_count=6&locale=pt-br&custom_title=L%C3%ADnguas%20dominadas&border_radius=0&bg_color=0c0b0a&border_color=2b2722&title_color=d9d0c0&text_color=a39a8b" alt="Linguagens mais usadas">
+  <img src="https://raw.githubusercontent.com/welissontiago/welissontiago/output/registros.svg" width="100%" alt="Registros do GitHub de Uelisson Tiago: contribuições, commits, pull requests, repositórios, estrelas e linguagens mais usadas">
 </p>
 
 <br>

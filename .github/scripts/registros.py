@@ -92,12 +92,12 @@ def build(u):
     for x, y, d in ((0, 0, "M.5 16V.5H16"), (W - 16, 0, "M0 .5H15.5V16"), (0, H - 16, "M.5 0V15.5H16"), (W - 16, H - 16, "M15.5 0V15.5H0")):
         o.append(f'<g transform="translate({x} {y})"><path d="{d}" fill="none" stroke="{GOLDD}"/></g>')
     rows = [
-        [("Contribuições no ano", u["contributionsCollection"]["contributionCalendar"]["totalContributions"]),
-         ("Commits no ano", u["contributionsCollection"]["totalCommitContributions"]),
+        [("Contribuições (12 meses)", u["contributionsCollection"]["contributionCalendar"]["totalContributions"]),
+         ("Commits (12 meses)", u["contributionsCollection"]["totalCommitContributions"]),
          ("Pull requests", u["pullRequests"]["totalCount"])],
         [("Repositórios públicos", u["repositories"]["totalCount"]),
          ("Estrelas recebidas", stars),
-         ("Issues abertas", u["issues"]["totalCount"])],
+         ("Issues criadas", u["issues"]["totalCount"])],
     ]
     colw = (W - 2 * P - 48) / 2
     for ci, col in enumerate(rows):

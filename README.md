@@ -13,7 +13,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="img/souls/lore-light.png">
-  <img src="img/souls/lore-dark.png" width="100%" alt="Um estudante de Engenharia de Software vindo de Salvador. viciado na área levando pouca coisa: Java, Spring Boot e uma xícara de café que nunca esfria.">
+  <img src="img/souls/lore-dark.png" width="100%" alt="Um estudante de Engenharia de Software vindo de Salvador. viciado em evoluir na área levando pouca coisa: Java, Spring Boot e uma xícara de café que nunca esfria.">
 </picture>
 
 <p align="center">

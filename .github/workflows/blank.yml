@@ -31,7 +31,10 @@ jobs:
       # estatísticas próprias no estilo do README (não depende do github-readme-stats)
       - name: Registros
         continue-on-error: true
-        run: python3 .github/scripts/registros.py dist/registros.svg
+        # a pasta dist é criada pelo container do snk como root, por isso o sudo cp
+        run: |
+          python3 .github/scripts/registros.py /tmp/registros.svg
+          sudo cp /tmp/registros.svg dist/registros.svg
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USER_LOGIN: ${{ github.repository_owner }}
